@@ -1,2 +1,2 @@
 # apnacollege-demo
-<u> Author - Vivekanand <u>
+<u> Author - Vivekanand </u>
