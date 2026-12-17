@@ -1,2 +1,2 @@
 # apnacollege-demo
-<u> Author - Vivekanand </u>
+Author - Vivekanand (ToD Technologies)
